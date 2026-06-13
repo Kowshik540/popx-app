@@ -1,0 +1,94 @@
+.login-container {
+  padding: 36px 28px 40px;
+  min-height: 680px;
+}
+
+.login-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a2e;
+  line-height: 1.25;
+  margin-bottom: 12px;
+  letter-spacing: -0.3px;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #888;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Reuse same floating-label field style from Register */
+.form-field {
+  position: relative;
+  border: 1.5px solid #ddd;
+  border-radius: 6px;
+  padding: 10px 14px 10px;
+  background: #fff;
+  transition: border-color 0.2s;
+}
+
+.form-field:focus-within {
+  border-color: #6c2bd9;
+}
+
+.field-label {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #6c2bd9;
+  margin-bottom: 4px;
+  letter-spacing: 0.1px;
+}
+
+.field-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #aaa;
+  font-family: inherit;
+}
+
+.field-input::placeholder {
+  color: #aaa;
+}
+
+.field-input:focus {
+  color: #1a1a2e;
+}
+
+.login-btn {
+  margin-top: 6px;
+  padding: 16px;
+  background-color: #c4c4c4;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  width: 100%;
+  letter-spacing: 0.2px;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.login-btn.active {
+  background-color: #6c2bd9;
+}
+
+.login-btn.active:hover {
+  opacity: 0.9;
+}
+
+.login-btn:active {
+  transform: scale(0.98);
+}
